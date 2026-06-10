@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@layer base {
+  html, body {
+    overscroll-behavior-y: none; /* Prevent pull-to-refresh on Android */
+    -webkit-touch-callout: none; /* Prevent long-press context menu */
+    -webkit-user-select: none; /* Prevent text selection */
+    user-select: none;
+    touch-action: pan-x pan-y; /* Prevent pinch-zoom natively */
+    -webkit-tap-highlight-color: transparent; /* Remove tap highlights */
+    background-color: #000;
+    color: #fff;
+  }
+}
